@@ -1,0 +1,149 @@
+{
+ "note": "Known acts not in this record, each with the reason.",
+ "acts": [
+  {
+   "id": "unified-economic-agreement-1981",
+   "reason": "Unified Economic Agreement: signed on 11 November 1981; the sources disagree on the day it entered into force"
+  },
+  {
+   "id": "riyadh-agreement-2013",
+   "reason": "Riyadh Agreement with Endorsement Agreement: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+  },
+  {
+   "id": "unified-excise-agreement",
+   "reason": "Unified Agreement for Excise Tax of the Cooperation Council for the Arab States of the Gulf: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+  },
+  {
+   "id": "general-environment",
+   "reason": "النظام العام لحماية البيئة: approved in September 1996; the day is not given"
+  },
+  {
+   "id": "unified-wildlife",
+   "reason": "النظام الموحد لحماية الحياة الفطرية وإنمائها: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+  },
+  {
+   "id": "food-water-radionuclides-guidance",
+   "reason": "الدليل الإسترشادي لوضع مستويات الاجراءات في النويدات المشعة الموجودة في الأغذية أو المياه أو المحاصيل: guidance, not a rule"
+  },
+  {
+   "id": "unified-waste-management",
+   "reason": "النظام الموحد لادارة النفايات 1999: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+  },
+  {
+   "id": "unified-healthcare-waste",
+   "reason": "النظام الموحد لادارة نفايات الرعاية الصحية بدول مجلس التعاون 2002: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+  },
+  {
+   "id": "wildlife-conservation-agreement",
+   "reason": "اتفاقية المحافظة على الحياة الفطرية: the day on which the fourth ratification brought it into force was not found"
+  },
+  {
+   "id": "unified-forests-and-rangelands",
+   "reason": "النظام الموحد للغابات والمراعي: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+  },
+  {
+   "id": "water-resources-protection",
+   "reason": "نظام المحافظة على مصادر المياه: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+  },
+  {
+   "id": "municipal-fees-guidance",
+   "reason": "الدليل الاسترشادي للرسوم البلدية وطرق تحصيلها: guidance, not a rule"
+  },
+  {
+   "id": "advertising-panels-guidance",
+   "reason": "الدليل الاسترشادي للمواصفات والمعايير الخاصة باللوحات الاعلانية: guidance, not a rule"
+  },
+  {
+   "id": "highway-service-facilities-guidance",
+   "reason": "الدليل الإسترشادي لمعايير تطوير المرافق الخدمية على الطرق السريعة في دول مجلس التعاون لدول الخليج العربية 2013: guidance, not a rule"
+  },
+  {
+   "id": "solid-municipal-waste-guidance",
+   "reason": "الدليل الإسترشادي لإدارة النفايات البلدية الصلبة في دول مجلس التعاون لدول الخليج العربية 2013: guidance, not a rule"
+  },
+  {
+   "id": "city-beautification-guidance",
+   "reason": "الدليل الاسترشادي لتجميل المدن لبلديات دول مجلس التعاون: guidance, not a rule"
+  },
+  {
+   "id": "uniform-public-prosecution-instructions",
+   "reason": "التعليمات القضائية: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+  },
+  {
+   "id": "disability-model-law",
+   "reason": "القانون الموحد لتمكين ذوي الإعاقة: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+  },
+  {
+   "id": "prosecution-inspection-guidance",
+   "reason": "اللائحة الإسترشادية للتفتيش على اعمال اعضاء النيابات العامة: guidance, not a rule"
+  },
+  {
+   "id": "child-protection-investigation-rules",
+   "reason": "قواعد حماية الطفل: the text gives no date"
+  },
+  {
+   "id": "trade-remedies-implementation-rules-2004",
+   "reason": "Rules of Implementation of the GCC Common Law on Anti-dumping, Countervailing Measures and Safeguards: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+  },
+  {
+   "id": "antidumping-hydraulic-cement-iran-sunset-2026",
+   "reason": "Continuation of definitive anti-dumping duties on hydraulic cement originating in or exported from Iran: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+  },
+  {
+   "id": "antidumping-aluminium-china-sunset-opening-2026",
+   "reason": "Initiation of anti-dumping sunset review of aluminium alloy plates, sheets and strip from China: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+  },
+  {
+   "id": "antidumping-float-glass-china-malaysia-2026",
+   "reason": "Definitive anti-dumping duties on selected float and surface-ground or polished glass from China and Malaysia: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+  },
+  {
+   "id": "antidumping-uncoated-paper-opening-2026",
+   "reason": "Initiation of anti-dumping investigation into specified uncoated paper from China, India and Thailand: the notice gives no day of its own"
+  },
+  {
+   "id": "common-trade-remedies-law-revised-2011",
+   "reason": "القانون (النظام) الموحد لمكافحة الإغراق والتدابير التعويضية والوقائية لدول مجلس التعاون (المعدل): the published scan could not be read well enough"
+  },
+  {
+   "id": "trade-remedies-implementation-rules-revised-2011",
+   "reason": "اللائحة التنفيذية للقانون (النظام) الموحد لمكافحة الإغراق والتدابير التعويضية والوقائية (المعدلة): the published scan could not be read well enough"
+  },
+  {
+   "id": "ferrosilicomanganese-safeguard-opening",
+   "reason": "Initiation of safeguard investigation into ferro-silico-manganese imports: the notice gives no day of its own"
+  },
+  {
+   "id": "ferrosilicomanganese-safeguard-termination",
+   "reason": "Termination of safeguard investigation into ferro-silico-manganese imports: the notice gives no day of its own"
+  },
+  {
+   "id": "cement-additives-safeguard-opening",
+   "reason": "Initiation of safeguard investigation into prepared additives for cements, mortars or concretes: the notice gives no day of its own"
+  },
+  {
+   "id": "coated-flat-rolled-steel-definitive-safeguard",
+   "reason": "Definitive safeguard measures on specified coated flat-rolled iron or steel: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+  },
+  {
+   "id": "ceramic-tiles-antidumping-opening",
+   "reason": "Initiation of anti-dumping investigation into specified ceramic flags and tiles: the notice gives no day of its own"
+  },
+  {
+   "id": "uncoated-paper-definitive-antidumping",
+   "reason": "Definitive anti-dumping duties on specified uncoated paper and paperboard from Spain and Poland: the published file stores its customs codes out of order"
+  },
+  {
+   "id": "hydraulic-cement-antidumping-opening",
+   "reason": "Initiation of anti-dumping investigation into specified Portland and other hydraulic cements: the notice gives no day of its own"
+  },
+  {
+   "id": "steel-products-safeguard-opening",
+   "reason": "Initiation of safeguard investigation into increased imports of certain steel products: the notice gives no day of its own"
+  },
+  {
+   "id": "paperboard-antidumping-termination",
+   "reason": "Termination of an anti-dumping investigation into specified paperboard: the notice gives no day of its own"
+  }
+ ]
+}
