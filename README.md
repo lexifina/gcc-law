@@ -20,7 +20,7 @@ Language: Arabic (109), English (3).
 ## Limits of this record
 
 - The Council has no single official collection of its acts. This record holds those whose text and day could be established; `data/pending.json` lists the others that are known, and why each is left out.
-- Many acts are read from page images by text recognition and can contain reading errors. Numbers printed in Arabic-Indic digits were checked against the digits stored in the published file, or against the printed page.
+- Many acts are read from page images by text recognition and can contain reading errors. Where the published file stores its digits, numbers printed in Arabic-Indic digits were compared with them; in files that are only images, doubtful numbers were compared with the printed page.
 - In the monetary union agreement, one line of article 13 and the heading of article 14 are missing from the gazette's page; they are taken from the edition of the Gulf Monetary Council.
 - A common law binds inside a member state through a law of that state. The day given here is the Council's, not the day of any national law.
 - Most common laws are read from the official gazettes of Bahrain and Oman, which print the Council's text after the national law that applies it. Only the Council's text is held.
