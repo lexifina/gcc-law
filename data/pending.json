@@ -106,10 +106,6 @@
    "reason": "النظام الأساسي لمركز مجلس التعاون لإدارة حالات الطوارئ (Statute of the GCC Emergency Management Centre): it takes effect thirty days after the fourth ratification; that day was not found"
   },
   {
-   "id": "human-rights-office-mechanism",
-   "reason": "آلية عمل مكتب حقوق الإنسان بالأمانة العامة لمجلس التعاون (Working mechanism of the Human Rights Office of the Secretariat General): the published scan could not be read well enough"
-  },
-  {
    "id": "customs-rules-amendment-2007",
    "reason": "تعديل المادة الأولى من اللائحة التنفيذية لنظام الجمارك الموحد (Amendment of art. 1 of the customs Rules): the national gazette publishes only the order that applies it"
   },
@@ -124,10 +120,6 @@
   {
    "id": "customs-rules-amendment-2021",
    "reason": "تعديل اللائحة التنفيذية للنظام الموحد للجمارك (Amendments to the customs Rules (2021)): the only text published merges it with later amendments"
-  },
-  {
-   "id": "antidumping-standing-committee-rules",
-   "reason": "النظام الداخلي للجنة الدائمة لمكافحة الممارسات الضارة في التجارة الدولية (Internal rules of the Permanent Committee against harmful trade practices): the published scan could not be read well enough"
   },
   {
    "id": "national-industry-protection-1988",
@@ -146,10 +138,6 @@
    "reason": "تعديل المادة (1) من قانون (نظام) العلامات التجارية (Amendment of art. 1 of the Trademark Law): published only as a national law; the text the Council adopted is not given"
   },
   {
-   "id": "patent-bylaws-2021",
-   "reason": "اللائحة التنفيذية لنظام (قانون) براءات الاختراع (2021) (Implementing regulations of the Patent Law (2021)): the published scan could not be read well enough"
-  },
-  {
    "id": "commercial-arbitration-centre-rules",
    "reason": "لائحة إجراءات التحكيم أمام مركز التحكيم التجاري (Arbitral rules of procedure of the GCC Commercial Arbitration Centre): the day the ministers approved the rules was not found"
   },
@@ -164,10 +152,6 @@
   {
    "id": "gso-toys",
    "reason": "اللائحة الفنية الخليجية للعب الأطفال – الإصدار الثاني BD-131704-01 (Gulf technical regulation on toys, 2nd edition): the published scan could not be read well enough"
-  },
-  {
-   "id": "gso-water-fixtures",
-   "reason": "اللائحة الفنية الخليجية لأدوات ترشيد استهلاك المياه MC-230503-01 (Gulf technical regulation on water-saving fixtures): the published scan could not be read well enough"
   },
   {
    "id": "commercial-activity-retail-2000",
@@ -230,16 +214,8 @@
    "reason": "النظام الموحد لتسجيل المستحضرات البيطرية والتعامل بها (Common system for registering veterinary products): the published scan could not be read well enough"
   },
   {
-   "id": "animal-welfare-regulations",
-   "reason": "اللائحة التنفيذية لقانون (نظام) الرفق بالحيوان (Rules of Implementation of the Animal Welfare Law): the published scan could not be read well enough"
-  },
-  {
    "id": "wildlife-conservation-2001",
    "reason": "اتفاقية المحافظة على الحياة الفطرية ومواطنها الطبيعية (Convention on the Conservation of Wildlife and its Natural Habitats in the GCC countries): it takes effect ninety days after four member states have ratified it; that day was not found"
-  },
-  {
-   "id": "living-aquatic-resources-1998",
-   "reason": "النظام الموحد لاستغلال وحماية الثروة المائية الحية (Common system on the exploitation and protection of living aquatic resources): the published scan could not be read well enough"
   },
   {
    "id": "insurance-extension-military-2010",
@@ -250,24 +226,12 @@
    "reason": "دليل الإجراءات الصحية الموحدة في المنافذ الحدودية لدول مجلس التعاون (Unified guide to health procedures at border posts): the published scan could not be read well enough"
   },
   {
-   "id": "general-environment-law-1996",
-   "reason": "النظام العام للبيئة لمجلس التعاون (General Environment Law of the GCC): the published scan could not be read well enough"
-  },
-  {
    "id": "hazardous-chemicals-2001",
    "reason": "النظام الموحد لإدارة المواد الكيميائية الخطرة (Common system for hazardous chemicals): the published scan could not be read well enough"
   },
   {
-   "id": "water-resources-conservation",
-   "reason": "نظام المحافظة على مصادر المياه (Common system for conserving water resources): the published scan could not be read well enough"
-  },
-  {
    "id": "ambient-air-quality-rules-2004",
    "reason": "اللائحة التنفيذية لمقاييس جودة الهواء المحيط (Implementing rules on ambient air quality standards): the published scan could not be read well enough"
-  },
-  {
-   "id": "treated-wastewater-guidance-law",
-   "reason": "القانون (النظام) الاسترشادي لمياه الصرف الصحي المعالجة وإعادة استخدامها (Guidance law on treated wastewater and its reuse): the published scan could not be read well enough"
   },
   {
    "id": "lebanon-fta-framework-2004",
@@ -322,56 +286,8 @@
    "reason": "الاتفاقية الإطارية للتعاون الاقتصادي مع جمهورية البيرو (Framework agreement on economic cooperation with Peru): it takes effect when each side has told the other that its procedures are complete; that day was not found"
   },
   {
-   "id": "doha-document-penal-1997",
-   "reason": "وثيقة الدوحة للنظام (القانون) الجزائي الموحد (Doha Document, model Penal Code): the published scan could not be read well enough"
-  },
-  {
    "id": "muscat-document-personal-status-1996",
    "reason": "وثيقة مسقط للنظام (القانون) الموحد للأحوال الشخصية (Muscat Document, model Personal Status Law): the published scan could not be read well enough"
-  },
-  {
-   "id": "riyadh-document-criminal-procedure-2000",
-   "reason": "وثيقة الرياض للنظام (القانون) الموحد للإجراءات الجزائية (2000) (Riyadh Document, model Criminal Procedure Law (first version)): the published scan could not be read well enough"
-  },
-  {
-   "id": "riyadh-document-criminal-procedure-2005",
-   "reason": "وثيقة الرياض للنظام (القانون) الموحد للإجراءات الجزائية (المعدلة) (Riyadh Document, model Criminal Procedure Law (revised)): the published scan could not be read well enough"
-  },
-  {
-   "id": "muscat-document-evidence-2001",
-   "reason": "وثيقة مسقط للنظام (القانون) الموحد للإثبات (Muscat Document, model Evidence Law): the published scan could not be read well enough"
-  },
-  {
-   "id": "abu-dhabi-document-juveniles-2001",
-   "reason": "وثيقة أبوظبي للنظام (القانون) الموحد للأحداث (Abu Dhabi Document, model Juveniles Law): the published scan could not be read well enough"
-  },
-  {
-   "id": "manama-document-civil-procedure-2001",
-   "reason": "وثيقة المنامة للنظام (القانون) الموحد للإجراءات المدنية (المرافعات) (Manama Document, model Civil Procedure Law): the published scan could not be read well enough"
-  },
-  {
-   "id": "manama-document-advocacy-2001",
-   "reason": "وثيقة المنامة للنظام (القانون) الموحد للمحاماة (Manama Document, model Legal Profession Law): the published scan could not be read well enough"
-  },
-  {
-   "id": "muscat-document-land-registration-2002",
-   "reason": "وثيقة مسقط للنظام (القانون) الموحد للتسجيل العقاري العيني (Muscat Document, model Land Registration Law): the published scan could not be read well enough"
-  },
-  {
-   "id": "doha-document-notaries-2003",
-   "reason": "وثيقة الدوحة للنظام (القانون) الموحد لأعمال كتاب العدل (Doha Document, model Notaries Law): the published scan could not be read well enough"
-  },
-  {
-   "id": "abu-dhabi-document-conciliation-2003",
-   "reason": "وثيقة أبوظبي للنظام (القانون) الموحد للتوفيق والمصالحة (Abu Dhabi Document, model Conciliation Law): the published scan could not be read well enough"
-  },
-  {
-   "id": "kuwait-document-minors-property-2004",
-   "reason": "وثيقة الكويت للنظام (القانون) الموحد لرعاية أموال القاصرين (Kuwait Document, model law on the property of minors): the published scan could not be read well enough"
-  },
-  {
-   "id": "abu-dhabi-document-trafficking-2006",
-   "reason": "وثيقة أبوظبي للنظام (القانون) الموحد لمكافحة الاتجار بالأشخاص (Abu Dhabi Document, model law against trafficking in persons): the published scan could not be read well enough"
   },
   {
    "id": "kuwait-document-execution-2010",
@@ -380,14 +296,6 @@
   {
    "id": "kuwait-document-experts-2010",
    "reason": "وثيقة الكويت للنظام (القانون) الموحد لأعمال الخبرة أمام القضاء (Kuwait Document, model law on court experts): the published scan could not be read well enough"
-  },
-  {
-   "id": "riyadh-document-cybercrime-2012",
-   "reason": "وثيقة الرياض للنظام (القانون) الموحد لمكافحة جرائم تقنية المعلومات (Riyadh Document, model Cybercrime Law): the published scan could not be read well enough"
-  },
-  {
-   "id": "manama-document-judiciary-2013",
-   "reason": "وثيقة المنامة للنظام (القانون) الموحد للسلطة القضائية (Manama Document, model Judicial Authority Law): the published scan could not be read well enough"
   }
  ]
 }
