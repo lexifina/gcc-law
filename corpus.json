@@ -4,14 +4,14 @@
  "name": "Gulf Cooperation Council (GCC)",
  "code": "INT-GCC",
  "language": "ar",
- "acts": 13,
+ "acts": 87,
  "publisher": "Secretariat General of the Gulf Cooperation Council",
- "coverage": "13 acts, 1981 to 2019: the Charter, two agreements, the common law on trade remedies and notices made under it",
+ "coverage": "87 acts, 1981 to 2026: the Charter, agreements, common laws and regulations, model laws and trade notices",
  "history": "as-enacted",
  "history_from": "1981-05-25",
- "record_to": "2019-06-21",
+ "record_to": "2026-11-02",
  "checked_on": "2026-12-30",
- "record_note": "A small part of the law of the organisation. Most of its published Arabic files do not carry a text that can be reproduced reliably.",
+ "record_note": "The common laws and agreements whose text and day could be established. Other acts are listed with the reason they are left out.",
  "in_force_trailer": "In-force",
  "timezone": "Asia/Riyadh"
 }

@@ -10,40 +10,12 @@
    "reason": "Riyadh Agreement with Endorsement Agreement: the published file does not give a reliable text: its figures or words cannot be read with certainty"
   },
   {
-   "id": "unified-excise-agreement",
-   "reason": "Unified Agreement for Excise Tax of the Cooperation Council for the Arab States of the Gulf: the published file does not give a reliable text: its figures or words cannot be read with certainty"
-  },
-  {
-   "id": "general-environment",
-   "reason": "النظام العام لحماية البيئة: approved in September 1996; the day is not given"
-  },
-  {
-   "id": "unified-wildlife",
-   "reason": "النظام الموحد لحماية الحياة الفطرية وإنمائها: the published file does not give a reliable text: its figures or words cannot be read with certainty"
-  },
-  {
    "id": "food-water-radionuclides-guidance",
    "reason": "الدليل الإسترشادي لوضع مستويات الاجراءات في النويدات المشعة الموجودة في الأغذية أو المياه أو المحاصيل: guidance, not a rule"
   },
   {
-   "id": "unified-waste-management",
-   "reason": "النظام الموحد لادارة النفايات 1999: the published file does not give a reliable text: its figures or words cannot be read with certainty"
-  },
-  {
-   "id": "unified-healthcare-waste",
-   "reason": "النظام الموحد لادارة نفايات الرعاية الصحية بدول مجلس التعاون 2002: the published file does not give a reliable text: its figures or words cannot be read with certainty"
-  },
-  {
-   "id": "wildlife-conservation-agreement",
-   "reason": "اتفاقية المحافظة على الحياة الفطرية: the day on which the fourth ratification brought it into force was not found"
-  },
-  {
    "id": "unified-forests-and-rangelands",
    "reason": "النظام الموحد للغابات والمراعي: the published file does not give a reliable text: its figures or words cannot be read with certainty"
-  },
-  {
-   "id": "water-resources-protection",
-   "reason": "نظام المحافظة على مصادر المياه: the published file does not give a reliable text: its figures or words cannot be read with certainty"
   },
   {
    "id": "municipal-fees-guidance",
@@ -79,11 +51,7 @@
   },
   {
    "id": "child-protection-investigation-rules",
-   "reason": "قواعد حماية الطفل: the text gives no date"
-  },
-  {
-   "id": "trade-remedies-implementation-rules-2004",
-   "reason": "Rules of Implementation of the GCC Common Law on Anti-dumping, Countervailing Measures and Safeguards: the published file does not give a reliable text: its figures or words cannot be read with certainty"
+   "reason": "قواعد حماية الطفل: no day found on which it took effect, in official or other sources"
   },
   {
    "id": "antidumping-hydraulic-cement-iran-sunset-2026",
@@ -98,52 +66,336 @@
    "reason": "Definitive anti-dumping duties on selected float and surface-ground or polished glass from China and Malaysia: the published file does not give a reliable text: its figures or words cannot be read with certainty"
   },
   {
-   "id": "antidumping-uncoated-paper-opening-2026",
-   "reason": "Initiation of anti-dumping investigation into specified uncoated paper from China, India and Thailand: the notice gives no day of its own"
-  },
-  {
-   "id": "common-trade-remedies-law-revised-2011",
-   "reason": "القانون (النظام) الموحد لمكافحة الإغراق والتدابير التعويضية والوقائية لدول مجلس التعاون (المعدل): the published scan could not be read well enough"
-  },
-  {
-   "id": "trade-remedies-implementation-rules-revised-2011",
-   "reason": "اللائحة التنفيذية للقانون (النظام) الموحد لمكافحة الإغراق والتدابير التعويضية والوقائية (المعدلة): the published scan could not be read well enough"
-  },
-  {
-   "id": "ferrosilicomanganese-safeguard-opening",
-   "reason": "Initiation of safeguard investigation into ferro-silico-manganese imports: the notice gives no day of its own"
-  },
-  {
-   "id": "ferrosilicomanganese-safeguard-termination",
-   "reason": "Termination of safeguard investigation into ferro-silico-manganese imports: the notice gives no day of its own"
-  },
-  {
-   "id": "cement-additives-safeguard-opening",
-   "reason": "Initiation of safeguard investigation into prepared additives for cements, mortars or concretes: the notice gives no day of its own"
-  },
-  {
    "id": "coated-flat-rolled-steel-definitive-safeguard",
    "reason": "Definitive safeguard measures on specified coated flat-rolled iron or steel: the published file does not give a reliable text: its figures or words cannot be read with certainty"
-  },
-  {
-   "id": "ceramic-tiles-antidumping-opening",
-   "reason": "Initiation of anti-dumping investigation into specified ceramic flags and tiles: the notice gives no day of its own"
   },
   {
    "id": "uncoated-paper-definitive-antidumping",
    "reason": "Definitive anti-dumping duties on specified uncoated paper and paperboard from Spain and Poland: the published file stores its customs codes out of order"
   },
   {
-   "id": "hydraulic-cement-antidumping-opening",
-   "reason": "Initiation of anti-dumping investigation into specified Portland and other hydraulic cements: the notice gives no day of its own"
+   "id": "privileges-immunities-1984",
+   "reason": "اتفاقية مزايا وحصانات مجلس التعاون لدول الخليج العربية (Agreement on Privileges and Immunities of the GCC): it takes effect when most member states have deposited their ratifications; that day was not found, and the sources disagree on the day of signature"
   },
   {
-   "id": "steel-products-safeguard-opening",
-   "reason": "Initiation of safeguard investigation into increased imports of certain steel products: the notice gives no day of its own"
+   "id": "joint-defence-agreement-2000",
+   "reason": "اتفاقية الدفاع المشترك لمجلس التعاون لدول الخليج العربية (Joint Defence Agreement of the GCC): the national gazettes publish only the decree that ratifies it"
   },
   {
-   "id": "paperboard-antidumping-termination",
-   "reason": "Termination of an anti-dumping investigation into specified paperboard: the notice gives no day of its own"
+   "id": "security-agreement-1994",
+   "reason": "الاتفاقية الأمنية لدول مجلس التعاون لدول الخليج العربية (1994) (Security Agreement of the GCC states (1994)): it takes effect a month after two thirds of the signatories have deposited their ratifications; that day was not found"
+  },
+  {
+   "id": "security-agreement-2012",
+   "reason": "الاتفاقية الأمنية بين دول مجلس التعاون لدول الخليج العربية (2012) (Security Agreement between the GCC states (2012)): it takes effect thirty days after two thirds of the signatories have deposited their ratifications; that day was not found"
+  },
+  {
+   "id": "counter-terrorism-2004",
+   "reason": "اتفاقية دول مجلس التعاون لدول الخليج العربية لمكافحة الإرهاب (GCC Convention on Combating Terrorism): it takes effect thirty days after two thirds of the member states have deposited their ratifications; that day was not found"
+  },
+  {
+   "id": "transfer-sentenced-persons-2006",
+   "reason": "اتفاقية نقل المحكوم عليهم بعقوبات سالبة للحرية بين دول مجلس التعاون (Agreement on the Transfer of Sentenced Persons between GCC states): it takes effect on the third ratification; that day was not found"
+  },
+  {
+   "id": "drug-criminal-information-centre-2008",
+   "reason": "النظام الأساسي لمركز المعلومات الجنائية لمكافحة المخدرات لدول مجلس التعاون (Statute of the Criminal Information Centre to Combat Drugs): it takes effect thirty days after the fourth ratification; that day was not found"
+  },
+  {
+   "id": "emergency-management-centre-2011",
+   "reason": "النظام الأساسي لمركز مجلس التعاون لإدارة حالات الطوارئ (Statute of the GCC Emergency Management Centre): it takes effect thirty days after the fourth ratification; that day was not found"
+  },
+  {
+   "id": "human-rights-office-mechanism",
+   "reason": "آلية عمل مكتب حقوق الإنسان بالأمانة العامة لمجلس التعاون (Working mechanism of the Human Rights Office of the Secretariat General): the published scan could not be read well enough"
+  },
+  {
+   "id": "customs-rules-amendment-2007",
+   "reason": "تعديل المادة الأولى من اللائحة التنفيذية لنظام الجمارك الموحد (Amendment of art. 1 of the customs Rules): the national gazette publishes only the order that applies it"
+  },
+  {
+   "id": "customs-exempt-goods-2002",
+   "reason": "قائمة السلع المعفاة من الضرائب (الرسوم) الجمركية (List of goods exempt under the GCC common tariff): the list annexed to it is not published with the text"
+  },
+  {
+   "id": "customs-law-amendment-2020",
+   "reason": "تعديل بعض أحكام النظام (القانون) الموحد للجمارك (Amendments to the Common Customs Law (2020)): the only text published merges it with later amendments"
+  },
+  {
+   "id": "customs-rules-amendment-2021",
+   "reason": "تعديل اللائحة التنفيذية للنظام الموحد للجمارك (Amendments to the customs Rules (2021)): the only text published merges it with later amendments"
+  },
+  {
+   "id": "antidumping-standing-committee-rules",
+   "reason": "النظام الداخلي للجنة الدائمة لمكافحة الممارسات الضارة في التجارة الدولية (Internal rules of the Permanent Committee against harmful trade practices): the published scan could not be read well enough"
+  },
+  {
+   "id": "national-industry-protection-1988",
+   "reason": "النظام الموحد لحماية المنتجات الصناعية ذات المنشأ الوطني (Common system for protecting industrial products of national origin): published only as a national law; the text the Council adopted is not given"
+  },
+  {
+   "id": "government-purchasing-priority-1986",
+   "reason": "القواعد الموحدة لإعطاء الأولوية في المشتريات الحكومية للمنتجات الوطنية (Common rules giving priority to national products in government purchasing (1986)): published only as a national law; the text the Council adopted is not given"
+  },
+  {
+   "id": "industrial-projects-coordination-1988",
+   "reason": "القواعد الموحدة للتنسيق وتشجيع إقامة المشاريع الصناعية (Common rules on coordinating industrial projects): published only as a national law; the text the Council adopted is not given"
+  },
+  {
+   "id": "trademark-law-amendment-2019",
+   "reason": "تعديل المادة (1) من قانون (نظام) العلامات التجارية (Amendment of art. 1 of the Trademark Law): published only as a national law; the text the Council adopted is not given"
+  },
+  {
+   "id": "patent-bylaws-2021",
+   "reason": "اللائحة التنفيذية لنظام (قانون) براءات الاختراع (2021) (Implementing regulations of the Patent Law (2021)): the published scan could not be read well enough"
+  },
+  {
+   "id": "commercial-arbitration-centre-rules",
+   "reason": "لائحة إجراءات التحكيم أمام مركز التحكيم التجاري (Arbitral rules of procedure of the GCC Commercial Arbitration Centre): the day the ministers approved the rules was not found"
+  },
+  {
+   "id": "gso-statute-2003",
+   "reason": "النظام الأساسي لهيئة التقييس لدول مجلس التعاون (Statute of the GCC Standardization Organization (GSO)): it takes effect on the fourth ratification; that day was not found"
+  },
+  {
+   "id": "accreditation-centre",
+   "reason": "اتفاقية إنشاء مركز الاعتماد الخليجي (Agreement establishing the Gulf Accreditation Centre): it takes effect when it is adopted; that day was not found"
+  },
+  {
+   "id": "gso-conformity-mark-2009",
+   "reason": "اللائحة الفنية الخليجية لشارة المطابقة BD09100501 (Gulf technical regulation on the conformity marking BD09100501): the published scan could not be read well enough"
+  },
+  {
+   "id": "gso-toys",
+   "reason": "اللائحة الفنية الخليجية للعب الأطفال – الإصدار الثاني BD-131704-01 (Gulf technical regulation on toys, 2nd edition): the published scan could not be read well enough"
+  },
+  {
+   "id": "gso-low-voltage",
+   "reason": "اللائحة الفنية الخليجية للأجهزة والمعدات الكهربائية منخفضة الجهد – الإصدار الثاني BD-142004-01 (Gulf technical regulation on low-voltage electrical equipment, 2nd edition): the published scan could not be read well enough"
+  },
+  {
+   "id": "gso-water-fixtures",
+   "reason": "اللائحة الفنية الخليجية لأدوات ترشيد استهلاك المياه MC-230503-01 (Gulf technical regulation on water-saving fixtures): the published scan could not be read well enough"
+  },
+  {
+   "id": "commercial-activity-retail-2000",
+   "reason": "ضوابط ممارسة تجارة التجزئة (Rules on GCC nationals practising retail trade): published only as a national law; the text the Council adopted is not given"
+  },
+  {
+   "id": "commercial-activity-retail-wholesale-2007",
+   "reason": "ضوابط ممارسة مواطني دول المجلس لتجارة التجزئة والجملة (المعدلة) (Rules on GCC nationals practising retail and wholesale trade, amended): published only as a national law; the text the Council adopted is not given"
+  },
+  {
+   "id": "share-trading-2002",
+   "reason": "ضوابط تملك وتداول مواطني دول المجلس للأسهم وتأسيس الشركات (Equal treatment in owning and trading shares and forming companies): the national gazette publishes only the order that applies it"
+  },
+  {
+   "id": "real-estate-ownership-1984",
+   "reason": "تنظيم تملك العقار لمواطني دول مجلس التعاون (1984) (Regulation of real-estate ownership by GCC nationals (1984)): the national gazette publishes only the decree that applies it"
+  },
+  {
+   "id": "real-estate-ownership-1993",
+   "reason": "تنظيم تملك مواطني دول المجلس للعقار (1993) (Regulation of real-estate ownership by GCC nationals (1993)): published only as a national law; the text the Council adopted is not given"
+  },
+  {
+   "id": "excise-amendment-2025",
+   "reason": "تعديل الاتفاقية الموحدة للضريبة الانتقائية (Amendment of the Unified Excise Tax Agreement): the day it takes effect was not found"
+  },
+  {
+   "id": "vat-amendment-2025",
+   "reason": "تعديل الاتفاقية الموحدة لضريبة القيمة المضافة (Amendment of the Unified VAT Agreement): the national gazette publishes only the decree that ratifies it"
+  },
+  {
+   "id": "payment-systems-link-2021",
+   "reason": "اتفاقية نظام ربط أنظمة المدفوعات بين دول مجلس التعاون (Agreement on linking the payment systems of the GCC states): it takes effect after the second ratification; that day was not found"
+  },
+  {
+   "id": "economic-judicial-authority-2016",
+   "reason": "النظام الأساسي للهيئة القضائية الاقتصادية (Statute of the GCC Economic Judicial Authority): it takes effect three months after every member state has ratified it; no source says that this has happened"
+  },
+  {
+   "id": "gccia-statute-1999",
+   "reason": "عقد التأسيس والنظام الأساسي لهيئة الربط الكهربائي لدول مجلس التعاون (Memorandum and Articles of the GCC Interconnection Authority): it takes effect when it is approved and published under the law of the seat; that day was not found"
+  },
+  {
+   "id": "electricity-interconnection-2009",
+   "reason": "الاتفاقية العامة للربط الكهربائي لدول مجلس التعاون (General Agreement on Electricity Interconnection): the sources disagree on the day of signature"
+  },
+  {
+   "id": "railway-general-agreement",
+   "reason": "الاتفاقية العامة لربط دول مجلس التعاون بمشروع سكة الحديد (General Agreement linking the GCC states by the railway project): neither the text nor its decree gives a day"
+  },
+  {
+   "id": "port-state-control-mou",
+   "reason": "مذكرة التفاهم الخاصة بالتفتيش والرقابة على السفن في موانئ دول مجلس التعاون (Riyadh MoU on port state control): the national gazette publishes only the decree that ratifies it"
+  },
+  {
+   "id": "seeds-regulations-2008",
+   "reason": "اللائحة التنفيذية لقانون (نظام) البذور والتقاوي والشتلات (Rules of Implementation of the Seeds Law): the published scan could not be read well enough"
+  },
+  {
+   "id": "veterinary-products-registration-1998",
+   "reason": "النظام الموحد لتسجيل المستحضرات البيطرية والتعامل بها (Common system for registering veterinary products): the published scan could not be read well enough"
+  },
+  {
+   "id": "animal-welfare-regulations",
+   "reason": "اللائحة التنفيذية لقانون (نظام) الرفق بالحيوان (Rules of Implementation of the Animal Welfare Law): the published scan could not be read well enough"
+  },
+  {
+   "id": "wildlife-conservation-2001",
+   "reason": "اتفاقية المحافظة على الحياة الفطرية ومواطنها الطبيعية (Convention on the Conservation of Wildlife and its Natural Habitats in the GCC countries): it takes effect ninety days after four member states have ratified it; that day was not found"
+  },
+  {
+   "id": "living-aquatic-resources-1998",
+   "reason": "النظام الموحد لاستغلال وحماية الثروة المائية الحية (Common system on the exploitation and protection of living aquatic resources): the published scan could not be read well enough"
+  },
+  {
+   "id": "insurance-extension-military-2010",
+   "reason": "النظام الموحد لمد الحماية التأمينية للعسكريين (Common system extending insurance cover to military personnel): the text published with it is that of the system for civil employees, held as `law/social-insurance/2004`"
+  },
+  {
+   "id": "border-health-procedures-2018",
+   "reason": "دليل الإجراءات الصحية الموحدة في المنافذ الحدودية لدول مجلس التعاون (Unified guide to health procedures at border posts): the published scan could not be read well enough"
+  },
+  {
+   "id": "general-environment-law-1996",
+   "reason": "النظام العام للبيئة لمجلس التعاون (General Environment Law of the GCC): the published scan could not be read well enough"
+  },
+  {
+   "id": "hazardous-chemicals-2001",
+   "reason": "النظام الموحد لإدارة المواد الكيميائية الخطرة (Common system for hazardous chemicals): the published scan could not be read well enough"
+  },
+  {
+   "id": "water-resources-conservation",
+   "reason": "نظام المحافظة على مصادر المياه (Common system for conserving water resources): the published scan could not be read well enough"
+  },
+  {
+   "id": "ambient-air-quality-rules-2004",
+   "reason": "اللائحة التنفيذية لمقاييس جودة الهواء المحيط (Implementing rules on ambient air quality standards): the published scan could not be read well enough"
+  },
+  {
+   "id": "treated-wastewater-guidance-law",
+   "reason": "القانون (النظام) الاسترشادي لمياه الصرف الصحي المعالجة وإعادة استخدامها (Guidance law on treated wastewater and its reuse): the published scan could not be read well enough"
+  },
+  {
+   "id": "lebanon-fta-framework-2004",
+   "reason": "اتفاقية إقامة منطقة تجارة حرة مع الجمهورية اللبنانية (Agreement on a free trade area with Lebanon): it takes effect when each side has told the other that its procedures are complete; that day was not found"
+  },
+  {
+   "id": "china-framework-2004",
+   "reason": "الاتفاقية الإطارية للتعاون الاقتصادي مع جمهورية الصين الشعبية (Framework agreement on economic cooperation with China): it takes effect when each side has told the other that its procedures are complete; that day was not found"
+  },
+  {
+   "id": "india-framework-2004",
+   "reason": "اتفاقية إطارية للتعاون الاقتصادي مع جمهورية الهند (Framework agreement on economic cooperation with India): it takes effect when each side has told the other that its procedures are complete; that day was not found"
+  },
+  {
+   "id": "mercosur-framework-2005",
+   "reason": "الاتفاقية الإطارية للتعاون الاقتصادي مع دول الميركوسور (Framework agreement on economic cooperation with Mercosur): it takes effect when each side has told the other that its procedures are complete; that day was not found"
+  },
+  {
+   "id": "malaysia-framework-2011",
+   "reason": "الاتفاقية الإطارية للتعاون الاقتصادي والتجاري مع ماليزيا (Framework agreement on economic cooperation with Malaysia): it takes effect when each side has told the other that its procedures are complete; that day was not found"
+  },
+  {
+   "id": "usa-framework-2012",
+   "reason": "الاتفاقية الإطارية للتعاون التجاري والاقتصادي مع الولايات المتحدة (Framework agreement on trade and economic cooperation with the United States): it takes effect when each side has told the other that its procedures are complete; that day was not found"
+  },
+  {
+   "id": "china-strategic-dialogue-2010",
+   "reason": "مذكرة التفاهم بشأن الحوار الاستراتيجي مع الصين (MoU on strategic dialogue with China): it takes effect when each side has told the other that its procedures are complete; that day was not found"
+  },
+  {
+   "id": "australia-strategic-dialogue-2011",
+   "reason": "مذكرة التفاهم بشأن الحوار الاستراتيجي مع أستراليا (MoU on strategic dialogue with Australia): it takes effect when each side has told the other that its procedures are complete; that day was not found"
+  },
+  {
+   "id": "pakistan-strategic-dialogue-2011",
+   "reason": "مذكرة التفاهم بشأن الحوار الاستراتيجي مع باكستان (MoU on strategic dialogue with Pakistan): it takes effect when each side has told the other that its procedures are complete; that day was not found"
+  },
+  {
+   "id": "hq-agreement-bahrain-2023",
+   "reason": "اتفاقية المقر بين مملكة البحرين والأمانة العامة لمجلس التعاون (Headquarters agreement, Bahrain and the Secretariat General): it takes effect when each side has told the other that its procedures are complete; that day was not found"
+  },
+  {
+   "id": "hq-agreement-oman-2021",
+   "reason": "اتفاقية المقر بين سلطنة عمان والأمانة العامة لمجلس التعاون (Headquarters agreement, Oman and the Secretariat General (2021)): it takes effect when each side has told the other that its procedures are complete; that day was not found"
+  },
+  {
+   "id": "hq-agreement-oman-2024",
+   "reason": "اتفاقية المقر بين سلطنة عمان والأمانة العامة لمجلس التعاون (2024) (Headquarters agreement, Oman and the Secretariat General (2024)): it takes effect when each side has told the other that its procedures are complete; that day was not found"
+  },
+  {
+   "id": "peru-framework-2012",
+   "reason": "الاتفاقية الإطارية للتعاون الاقتصادي مع جمهورية البيرو (Framework agreement on economic cooperation with Peru): it takes effect when each side has told the other that its procedures are complete; that day was not found"
+  },
+  {
+   "id": "doha-document-penal-1997",
+   "reason": "وثيقة الدوحة للنظام (القانون) الجزائي الموحد (Doha Document, model Penal Code): the published scan could not be read well enough"
+  },
+  {
+   "id": "muscat-document-personal-status-1996",
+   "reason": "وثيقة مسقط للنظام (القانون) الموحد للأحوال الشخصية (Muscat Document, model Personal Status Law): the published scan could not be read well enough"
+  },
+  {
+   "id": "riyadh-document-criminal-procedure-2000",
+   "reason": "وثيقة الرياض للنظام (القانون) الموحد للإجراءات الجزائية (2000) (Riyadh Document, model Criminal Procedure Law (first version)): the published scan could not be read well enough"
+  },
+  {
+   "id": "riyadh-document-criminal-procedure-2005",
+   "reason": "وثيقة الرياض للنظام (القانون) الموحد للإجراءات الجزائية (المعدلة) (Riyadh Document, model Criminal Procedure Law (revised)): the published scan could not be read well enough"
+  },
+  {
+   "id": "muscat-document-evidence-2001",
+   "reason": "وثيقة مسقط للنظام (القانون) الموحد للإثبات (Muscat Document, model Evidence Law): the published scan could not be read well enough"
+  },
+  {
+   "id": "abu-dhabi-document-juveniles-2001",
+   "reason": "وثيقة أبوظبي للنظام (القانون) الموحد للأحداث (Abu Dhabi Document, model Juveniles Law): the published scan could not be read well enough"
+  },
+  {
+   "id": "manama-document-civil-procedure-2001",
+   "reason": "وثيقة المنامة للنظام (القانون) الموحد للإجراءات المدنية (المرافعات) (Manama Document, model Civil Procedure Law): the published scan could not be read well enough"
+  },
+  {
+   "id": "manama-document-advocacy-2001",
+   "reason": "وثيقة المنامة للنظام (القانون) الموحد للمحاماة (Manama Document, model Legal Profession Law): the published scan could not be read well enough"
+  },
+  {
+   "id": "muscat-document-land-registration-2002",
+   "reason": "وثيقة مسقط للنظام (القانون) الموحد للتسجيل العقاري العيني (Muscat Document, model Land Registration Law): the published scan could not be read well enough"
+  },
+  {
+   "id": "doha-document-notaries-2003",
+   "reason": "وثيقة الدوحة للنظام (القانون) الموحد لأعمال كتاب العدل (Doha Document, model Notaries Law): the published scan could not be read well enough"
+  },
+  {
+   "id": "abu-dhabi-document-conciliation-2003",
+   "reason": "وثيقة أبوظبي للنظام (القانون) الموحد للتوفيق والمصالحة (Abu Dhabi Document, model Conciliation Law): the published scan could not be read well enough"
+  },
+  {
+   "id": "kuwait-document-minors-property-2004",
+   "reason": "وثيقة الكويت للنظام (القانون) الموحد لرعاية أموال القاصرين (Kuwait Document, model law on the property of minors): the published scan could not be read well enough"
+  },
+  {
+   "id": "abu-dhabi-document-trafficking-2006",
+   "reason": "وثيقة أبوظبي للنظام (القانون) الموحد لمكافحة الاتجار بالأشخاص (Abu Dhabi Document, model law against trafficking in persons): the published scan could not be read well enough"
+  },
+  {
+   "id": "kuwait-document-execution-2010",
+   "reason": "وثيقة الكويت للنظام (القانون) الموحد لتنفيذ الأحكام القضائية (Kuwait Document, model law on the execution of judgments): the published scan could not be read well enough"
+  },
+  {
+   "id": "kuwait-document-experts-2010",
+   "reason": "وثيقة الكويت للنظام (القانون) الموحد لأعمال الخبرة أمام القضاء (Kuwait Document, model law on court experts): the published scan could not be read well enough"
+  },
+  {
+   "id": "riyadh-document-cybercrime-2012",
+   "reason": "وثيقة الرياض للنظام (القانون) الموحد لمكافحة جرائم تقنية المعلومات (Riyadh Document, model Cybercrime Law): the published scan could not be read well enough"
+  },
+  {
+   "id": "manama-document-judiciary-2013",
+   "reason": "وثيقة المنامة للنظام (القانون) الموحد للسلطة القضائية (Manama Document, model Judicial Authority Law): the published scan could not be read well enough"
   }
  ]
 }
